@@ -1,0 +1,38 @@
+.banner {
+  background-image: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93');
+  background-size: cover;
+  background-position: center;
+  padding: 120px 20px;
+  color: #fff;
+  text-align: center;
+
+  &__content {
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  &__title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+  }
+
+  &__subtitle {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+  }
+
+  &__btn {
+    background-color: #e94e77;
+    border: none;
+    color: #fff;
+    padding: 14px 30px;
+    font-size: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    &:hover {
+      background-color: #d73f6a;
+    }
+  }
+}

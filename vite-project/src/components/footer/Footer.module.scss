@@ -1,0 +1,38 @@
+.footer {
+  background-color: #1b1b1b;
+  color: #ccc;
+  padding: 40px 20px;
+  text-align: center;
+
+  &__container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  &__logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 1rem;
+  }
+
+  &__nav {
+    margin-bottom: 1rem;
+
+    a {
+      color: #ccc;
+      margin: 0 12px;
+      text-decoration: none;
+      transition: 0.3s;
+
+      &:hover {
+        color: #fff;
+      }
+    }
+  }
+
+  &__copy {
+    font-size: 0.9rem;
+    color: #888;
+  }
+}
